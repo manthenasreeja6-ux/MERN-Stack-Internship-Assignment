@@ -1,0 +1,61 @@
+.task-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-top: 25px;
+  max-width: 500px;
+}
+
+.task-form input,
+.task-form textarea {
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 7px;
+  font-size: 15px;
+}
+
+.task-form textarea {
+  min-height: 100px;
+}
+
+.task-form button,
+.task-item button {
+  padding: 10px 15px;
+  background: #7c3aed;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.task-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+  margin-top: 20px;
+  border: 1px solid #eee;
+  border-radius: 8px;
+  gap: 15px;
+}
+
+.task-item button {
+  margin: 5px;
+}
+.sidebar nav button {
+  display: block;
+  width: 100%;
+  padding: 15px;
+  margin-bottom: 12px;
+  background: transparent;
+  color: black;
+  border: none;
+  text-align: left;
+  font-size: 16px;
+  cursor: pointer;
+  border-radius: 6px;
+}
+
+.sidebar nav button:hover {
+  background: #373252;
+}
